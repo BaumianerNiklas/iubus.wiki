@@ -1,4 +1,4 @@
-# Welcome to the Iubus wiki!
+**Welcome to the Iubus wiki!**
 
 Iubus is an intuitive framework on top of discord.js v14 for easily managing slash commands (and client events!). It is designed to get out of your way, by reducing boilerplate and making the process of both the initial setup and command creation, response, and deployment as simple as possible.
 
