@@ -3,6 +3,7 @@ To get started with Iubus, you will have to tell it some things about how your p
 import { IubusClient } from "iubus";
 
 const client = new IubusClient({
+    intents: /* ... */
     commandDir: "./dist/commands/",
     eventDir: "./dist/events/",
 });
