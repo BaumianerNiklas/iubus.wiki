@@ -6,15 +6,13 @@ Iubus is an intuitive framework on top of discord.js v14 for easily managing sla
 
 In your entry file: 
 ```ts
-import { Client } from "discord.js";
-import { Iubus } from "iubus";
+import { IubusClient } from "iubus";
 
-const client = new Client({ /* ... */ });
-
-new Iubus({
+const client = new IubusClient({
+    intents: /* ... */,
     commandDir: "./dist/commands/",
     eventDir: "./dist/events",
-}).init(client);
+});
 
 client.login("YOUR_TOKEN");
 ```
