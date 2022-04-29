@@ -13,7 +13,7 @@ const client = new IubusClient({
     commandDir: "./dist/commands/",
     eventDir: "./dist/events",
     deploy: {
-        deployOnChange: true // Re-deploy commands whenever Iubus detects a change in the command data
+        deployOnChange: true, // Re-deploy commands whenever Iubus detects a change in the command data
         token: "YOUR_TOKEN",
         applicationId: "YOUR_APPLICATION_ID",
         commandDir: "./dist/commands/",
