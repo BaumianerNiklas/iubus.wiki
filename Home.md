@@ -12,6 +12,14 @@ const client = new IubusClient({
     intents: /* ... */,
     commandDir: "./dist/commands/",
     eventDir: "./dist/events",
+    deploy: {
+        deployOnChange: true // Re-deploy commands whenever Iubus detects a change in the command data
+        token: "YOUR_TOKEN",
+        applicationId: "YOUR_APPLICATION_ID",
+        commandDir: "./dist/commands/",
+        deployGlobally: true, // defaults to false
+        guildId: "YOUR_GUILD_ID", // the guild to deploy to. Will be ignored if deployGlobally is set to true
+    }
 });
 
 client.login("YOUR_TOKEN");
@@ -36,18 +44,4 @@ export default new ChatInputCommand({
         interaction.reply({ content: text });
     },
 });
-```
-
-Then, for deploying commands to discord, in another file:
-```ts
-import { deployCommands } from "iubus";
-
-deployCommands({
-    token: "YOUR_TOKEN",
-    applicationId: "YOUR_APPLICATION_ID",
-    commandDir: "./dist/commands/",
-    deployGlobally: true, // defaults to false
-    guildId: "YOUR_GUILD_ID", // the guild to deploy to. Will be ignored if deployGlobally is set to true
-});
-
 ```
