@@ -20,9 +20,9 @@ client.login("YOUR_TOKEN");
 Then, in a command file (inside `commandDir`):
 ```ts
 import { ApplicationCommandOptionType, ChatInputCommandInteraction } from "discord.js";
-import { Command } from "iubus";
+import { ChatInputCommand } from "iubus";
 
-export default new Command({
+export default new ChatInputCommand({
     name: "echo", 
     description: "Echo back your text",
     options: {
