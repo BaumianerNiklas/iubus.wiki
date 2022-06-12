@@ -7,7 +7,7 @@ To create a command, all you have to do is call a class constructor and export t
 - `MessageContextMenuCommand` for message context menu commands (DAPI: MESSAGE, application command type 3)
 
 
- You have to do this inside any file inside the `dirs.commands` directory you specified when initializing your `IubusClient` (see the [[Setup|1. Setup]] page). This file can be nested deeply in as many subfolders as you want to. It also doesn't matter *how* you export the command, so you can use either named or default exports. It's even possible to export multiple commands per file, though it's usually recommended to keep one file per command. 
+ You have to do this inside any file inside the `dirs.commands` directory you specified when initializing your `IubusClient` (see the [[Setup|1) Setup]] page). This file can be nested deeply in as many subfolders as you want to. It also doesn't matter *how* you export the command, so you can use either named or default exports. It's even possible to export multiple commands per file, though it's usually recommended to keep one file per command. 
 
 ### Examples
 A simple command that doubles the users input and has some German localizations:
@@ -68,7 +68,7 @@ The structure of the data you can pass into the command constructors can roughly
     - `default_permission` ("permissions v1") can't be set with Iubus, as that is deprecated in favor of `default_member_permissions` and `dm_permission` ("permissions v2"), which Iubus implements
 2. "functional" properties that are handled by Iubus:
     - `run?` - `function`: This method gets called when the command is executed. The interaction gets passed as the single parameter. The type of this parameter is `ChatInputCommandInteraction`, `UserContextMenuCommandInteraction`, or `MessageContextMenuCommandInteraction`, depending on the command type.
-    - `inhibitors?` - `Array<string | Inhibitor>`: The inhibitors that should possibly inhibit the `run` method from getting called, see the [[Inhibitors|4. Inhibitors]] section.
+    - `inhibitors?` - `Array<string | Inhibitor>`: The inhibitors that should possibly inhibit the `run` method from getting called, see the [[Inhibitors|4) Inhibitors]] section.
     - `dontDeployGlobally?` - `boolean`: If `true`, stop this command from being deployed globally. Useful for e.g. owner-only or test commands.
     - `autocomplete?` - `(interaction: AutocompleteInteraction) => unknown` - A method that gets called when an `AutocompleteInteraction` is received on one of the options of the command. See "Autocomplete" section below. (Chat Input only)
     - `subcommands?` - `Record<string, SubcommandMethod | SubcommandGroup>`: An object resembling your subcommand structure for modularizing subcommands. See "Subcommands" section below. (Chat Input only)
