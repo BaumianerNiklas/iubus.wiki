@@ -33,11 +33,11 @@ It also automatically attaches an `interactionCreate` listener to your client re
 
 Note for the `*Dir` properties: These have to be relative to where you start your node process. So, if you start your process at `/path/to/project/`, then, with the above example, Iubus will scan `/path/to/project/dist/commands/` for command files.
 
-### Iubus Client Options
+### IubusClientOptions
 The options that can be passed into the constructor when creating a new `IubusClient` are all the standard `ClientOptions` for a standard discord.js `Client` plus...
 - `dirs?` - `DirectoryOptions`: Contains the various directories your project is made up of.
     - `dirs.commands?` - `string`: The path to the directory containing your command files.
     - `dirs.events?` - `string`: The path to the directory containing your event files.
     - `dirs.inhibitors?` - `string`: The path to the directory containing your inhibitor files, see the inhibitor section (TBD)
-- `deploy?` - `DeployOptions & { deployOnChange?: boolean }`: See the Command Deployment section (TBD)
+- `deploy?` - `DeployOptions & { deployOnChange?: boolean }`: See the [[Command Deployment section|2) Commands#Deploying-Commands]]
 
