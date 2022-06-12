@@ -38,6 +38,6 @@ The options that can be passed into the constructor when creating a new `IubusCl
 - `dirs?` - `DirectoryOptions`: Contains the various directories your project is made up of.
     - `dirs.commands?` - `string`: The path to the directory containing your command files.
     - `dirs.events?` - `string`: The path to the directory containing your event files.
-    - `dirs.inhibitors?` - `string`: The path to the directory containing your inhibitor files, see the inhibitor section (TBD)
+    - `dirs.inhibitors?` - `string`: The path to the directory containing your inhibitor files, see the [[Inhibitor section|4) Inhibitors]]
 - `deploy?` - `DeployOptions & { deployOnChange?: boolean }`: See the [[Command Deployment section|2) Commands#Deploying-Commands]]
 
