@@ -17,7 +17,7 @@ const client = new IubusClient({
     intents: /* ... */,
     dirs: {
         commands: "./dist/commands/",
-        events: "./dist/events/,
+        events: "./dist/events/",
     },
     deploy: {
         token: "YOUR_TOKEN",
