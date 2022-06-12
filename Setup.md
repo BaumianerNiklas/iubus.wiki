@@ -12,8 +12,18 @@ import { IubusClient } from "iubus";
 
 const client = new IubusClient({
     intents: /* ... */,
-    commandDir: "./dist/commands/",
-    eventDir: "./dist/events/",
+    dirs: {
+        commands: "./dist/commands/"
+        events: "./dist/events/",
+        inhibitors: "./dist/events/",
+    },
+    deploy: {
+        token: "YOUR_TOKEN",
+        applicationId: "YOUR_APPLICATION_ID",
+        guildId: "YOUR_GUILD_ID, // will be ignored if `deployGlobally` is set to true
+        deployGlobally: true, // defaults to false
+        deployOnChange: true, // re-deploy commands whenever Iubus detects a change in the command data
+    },
 });
 
 client.login("YOUR_TOKEN");
@@ -24,6 +34,7 @@ It also automatically attaches an `interactionCreate` listener to your client re
 Note for the `*Dir` properties: These have to be relative to where you start your node process. So, if you start your process at `/path/to/project/`, then, with the above example, Iubus will scan `/path/to/project/dist/commands/` for command files.
 
 ### Iubus Client Options
+The options that can be passed into the constructor when creating a new `IubusClient` are all the standard `ClientOptions` for a standard discord.js `Client` plus...
 - `dirs?` - `DirectoryOptions`: Contains the various directories your project is made up of.
     - `dirs.commands?` - `string`: The path to the directory containing your command files.
     - `dirs.events?` - `string`: The path to the directory containing your event files.
