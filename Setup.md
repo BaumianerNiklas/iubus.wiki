@@ -1,3 +1,11 @@
+## Installation
+First you'll need to install `iubus` and discord.js via your package manager of choice. Be sure that your discord.js version always matches the discord.js version Iubus uses, otherwise things, especially typings, will probably break (iubus should pretty much always be up-to date and use the latest discord.js release).
+```sh
+npm i discord.js@dev iubus
+```
+NOTE: iubus is not released as a npm package yet. I am waiting until discord.js v14 gets a stable release, as it currently is only in a dev release and iubus only works with discord.js v14. 
+
+## Setting up Iubus
 To get started with Iubus, you will have to tell it some things about how your project is structured (like where your command files live). This is really simple and only consists of constructing a new `IubusClient` object and logging it in with the usual `#login` method. This `IubusClient` acts as your discord.js client and an entry point to Iubus that controls everything needed for the framework to function. You should do this in your entry file: 
 ```ts
 import { IubusClient } from "iubus";
