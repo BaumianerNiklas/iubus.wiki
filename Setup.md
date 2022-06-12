@@ -22,9 +22,11 @@ And that's all that should be necessary for setting up Iubus! Upon calling `#log
 It also automatically attaches an `interactionCreate` listener to your client required for Iubus to function that deals with processing interactions.
 
 Note for the `*Dir` properties: These have to be relative to where you start your node process. So, if you start your process at `/path/to/project/`, then, with the above example, Iubus will scan `/path/to/project/dist/commands/` for command files.
-### Iubus Options
 
-| property     | description                                 | required |
-| ------------ | ------------------------------------------- | -------- |
-| `commandDir` | The directory containing your command files | false    |
-| `eventDir`   | The directory containing your event files   | false    |
+### Iubus Client Options
+- `dirs?` - `DirectoryOptions`: Contains the various directories your project is made up of.
+    - `dirs.commands?` - `string`: The path to the directory containing your command files.
+    - `dirs.events?` - `string`: The path to the directory containing your event files.
+    - `dirs.inhibitors?` - `string`: The path to the directory containing your inhibitor files, see the inhibitor section (TBD)
+- `deploy?` - `DeployOptions & { deployOnChange?: boolean }`: See the Command Deployment section (TBD)
+
