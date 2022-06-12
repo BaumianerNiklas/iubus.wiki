@@ -20,7 +20,7 @@ const client = new IubusClient({
     deploy: {
         token: "YOUR_TOKEN",
         applicationId: "YOUR_APPLICATION_ID",
-        guildId: "YOUR_GUILD_ID, // will be ignored if `deployGlobally` is set to true
+        guildId: "YOUR_GUILD_ID", // will be ignored if `deployGlobally` is set to true
         deployGlobally: true, // defaults to false
         deployOnChange: true, // re-deploy commands whenever Iubus detects a change in the command data
     },
