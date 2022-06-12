@@ -5,6 +5,10 @@ Iubus is an intuitive framework on top of discord.js v14 for easily managing sla
 ## About this Wiki
 This wiki is both the guide and the documentation for the framework. It is made up of sections about [[Setup |1) Setup]], [[Commands|2) Commands]], [[Events|3) Events]] (TBD), [[Inhibitors|4) Inhibitors]] (TBD) and [[Miscellaneous Information|5) Miscellaneous Information]] (TBD), which can be accessed through the sidebar.
 
+You'll find options and interfaces documented via the following syntax:
+`optionName` - `type (in TypeScript syntax)`: description
+If `optionName` has a `?` after its name it's an *optional* field.
+
 Any piece of code in the wiki uses TypeScript and ESM (which iubus itself is also made in). It is expected you can change your code accordingly if you have a different coding environment. 
 
 ## Quick start 
