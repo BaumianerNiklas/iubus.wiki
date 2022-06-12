@@ -3,7 +3,7 @@
 Iubus is an intuitive framework on top of discord.js v14 for easily managing slash commands (and client events!). It is designed to get out of your way, by reducing boilerplate and making the process of both the initial setup and command creation, response, and deployment as simple as possible.
 
 ## About this Wiki
-This wiki is both the guide and the documentation for the framework. It is made up of sections about [[Setup || 1. Setup]], [[Commands|2. Commands]], Events (TBD), Inhibitors (TBD) and Miscellaneous Information (TBD), which can be accessed through the sidebar.
+This wiki is both the guide and the documentation for the framework. It is made up of sections about [[Setup |1. Setup]], [[Commands|2. Commands]], Events (TBD), Inhibitors (TBD) and Miscellaneous Information (TBD), which can be accessed through the sidebar.
 
 Any piece of code in the wiki uses TypeScript and ESM (which iubus itself is also made in). It is expected you can change your code accordingly if you have a different coding environment. 
 
