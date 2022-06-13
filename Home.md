@@ -11,7 +11,7 @@ You'll find options and interfaces documented via the following syntax:
 
 If `optionName` has a `?` after its name it's an *optional* field.
 
-Any piece of code in the wiki uses TypeScript and ESM (which iubus itself is also made in). It is expected you can change your code accordingly if you have a different coding environment. 
+Any piece of code in the wiki uses TypeScript and ESM. It is expected you can adapt your code accordingly if you have a different coding environment. Iubus itself is written using TypeScript and ESM so it provides first-class support for them. 
 
 ## Quick start 
 
