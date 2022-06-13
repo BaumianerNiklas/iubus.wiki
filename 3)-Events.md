@@ -2,7 +2,7 @@ Iubus can also handle client events for you in a simple way similar to how it ha
 
 ### EventOptions
 - `name` - `string`: The name/key of the event. Has to be a valid event name, see [discord.js Client docs](https://discord.js.org/#/docs/discord.js/main/class/Client) for all available events.
-- `once?` - `boolean`: Whether to only run the listener on the. If `true`, attaches the listener to to the client via `Client#once`, otherwise does so with `Client#on`.
+- `once?` - `boolean`: Whether to only run the listener on the. If `true`, attaches the listener to to the client via `Client#once`, otherwise does so with `Client#on`. Defaults to `false`.
 - `run` - `function`: The listener that should get ran when the event fires. This method gets passed different parameters depending on which event is specified by `name`. These parameters can also be seen in the [discord.js Client docs](https://discord.js.org/#/docs/discord.js/main/class/Client) under "Events" and the corresponding event name.
 
 ### Examples
