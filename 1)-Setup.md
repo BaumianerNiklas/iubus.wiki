@@ -3,7 +3,7 @@ First you'll need to install `iubus` and discord.js via your package manager of 
 ```sh
 npm i discord.js@dev iubus
 ```
-Iubus is **ESM only**, as it is written in ESM itself. This means you **cannot** use this library if you're using CJS (i.e. `require` syntax). For a migration guide and further reasons, see [here](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c) and [here](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c#gistcomment-3850716).
+Iubus is **ESM only**, as it is written in ESM itself. This means you **cannot** use this library if you're using CJS (i.e. `require` syntax). For a migration guide and further reasons, see [here](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c) and [here](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c?permalink_comment_id=3850849#gistcomment-3850849).
 
 NOTE: iubus is not released as a npm package yet. I am waiting until discord.js v14 gets a stable release, as it currently is only in a dev release and iubus only works with discord.js v14. 
 
