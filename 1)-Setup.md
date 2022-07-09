@@ -17,6 +17,7 @@ const client = new IubusClient({
     dirs: {
         commands: "./dist/commands/",
         events: "./dist/events/",
+        iubusEvents: "./dist/iubusEvents/",
         inhibitors: "./dist/events/",
     },
     deploy: {
@@ -40,6 +41,7 @@ The options that can be passed into the constructor when creating a new `IubusCl
 - `dirs?` - `DirectoryOptions`: Contains the various directories your project is made up of.
     - `dirs.commands?` - `string`: The path to the directory containing your command files.
     - `dirs.events?` - `string`: The path to the directory containing your event files.
+    - `dirs.iubusEvents?` - `string`: The path to the directory containing your iubus event files, see the [[IubusEvents section| 3) Events#Iubus-Events]]
     - `dirs.inhibitors?` - `string`: The path to the directory containing your inhibitor files, see the [[Inhibitor section|4) Inhibitors]]
 - `deploy?` - `DeployOptions & { deployOnChange?: boolean }`: See the [[Command Deployment section|2) Commands#Deploying-Commands]]
 
