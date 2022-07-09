@@ -65,6 +65,7 @@ Here's a list of available iubus events, displayed in the following syntax:
 
 - `commandsDeploy`: emitted when iubus deploys commands to the Discord API. This only gets emitted for auto-redeploys, as Iubus needs access to your `IubusClient` to emit iubus events.
   - `ApplicationCommandData[]`: the commands that were sent to the Discord API
+  - `DeployOptions`: the options that configured the command deployment. These were defined by you in the `deploy` option when instantiating a `IubusClient`.
 
 ## Example
 A simple listener that logs when Iubus re-deploys commands to the Discord API automatically
