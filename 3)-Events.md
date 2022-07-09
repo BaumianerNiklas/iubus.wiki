@@ -33,3 +33,33 @@ export default new Event({
 	},
 });
 ```
+
+## Iubus Events
+Iubus also provides so called `Iubus Events` that get emitted whenever something related to iubus happens inside the framework, e.g. commands being auto-deployed or an inhibitor being run. Listeners to these events are created in the exact same way as regular `Event`s, except the constructor is called `IubusEvent` and doesn't have a `once` option. The corresponding directory client option is `dirs.iubusEvents`. 
+
+### List of IubusEvents 
+Here's a list of available iubus events, displayed in the following syntax: 
+`eventKey`: description (minus a "emitted when")
+  - `param1`: description of first payload parameter
+  - ... further parameters that are passed
+- `commandRun`: a command run methods gets executed
+  - `BaseCommand`: the command object which was executed
+  - `CommandInteraction`: the interaction that was received for this command to fire
+- `autocompleteRun`: an autocomplete method gets exectued
+  - `ChatInputCommand`: the command object whose autocomplete method was triggered
+  - `AutocompleteInteraction`: the autocomplete interaction that triggered the method
+- `inhibitorRun`:  an Inhibitor was ran
+  - `boolean`: the result of the Inhibitor (i.e. the return value of the inhibitors run method)
+  - `Inhibitor`: the inhibitor that was ran
+  - `CommandInteration`: the interaction that was received for the command and inhibitor to trigger
+  - `BaseCommand`: the command the interaction was received on and the inhibitor is attached to
+
+- `commandRegister`: a command is registered and attached to the `IubusClient`
+  - `BaseCommand`: the command that was attached to the client
+- `eventRegister`: an `Event` is registered and a listener is attached to the client
+  - `Event`: the event that was registered
+- `inhibitorRegister`: `Inhibitor` is registered and attached to the client
+  - `Inhibitor`: the inhibitor that was registered
+
+- `commandsDeploy`: emitted when iubus deploys commands to the Discord API. This only gets emitted for auto-redeploys, as Iubus needs access to your `IubusClient` to emit iubus events.
+  - `ApplicationCommandData[]`: the commands that were sent to the Discord API
