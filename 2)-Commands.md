@@ -220,6 +220,8 @@ client.login("YOUR_TOKEN");
 
 Now, if there's this comfortable option to just let Iubus handle the deployment automatically, why should I even bother doing it manually? Well, if you're confident, probably none. However, with automatic deployment you don't get to see when Iubus deploys again. This should of course only happen when you change your command data, but it can be easy to forget that there are still requests sent out to the Discord API. There may be features in the future to listen to when Iubus re-deploys or even customize the behaviour, making it more transparent. For now though, if you're going the route of automatic deployment, you should always keep in mind that Iubus still makes requests to the API when you change your command data. ~~Plus there's always the possibility I screwed up the change detection and Iubus re-deploys every time you start your bot~~, though that shouldn't be the case according to my testing :'D
 
+**WARNING**: Iubus currently ALWAYS redeploys commands, whether or not their data has actually changed. I __believe__ this is because Iubus already implements application command localizations and sends that data to the API. However, as localizations are still in beta, Discord does not fill these fields when fetching commands from the API. For the change detection to work, Iubus fetches the remote commands and transforms the local commands to the same format to compare them, which is now faulty as local commands have extra fields the remotes ones do not.
+
 ### DeployOptions
 - `token` - `string`: The token of your bot
 - `applicationId` - `string`: The application ID of your bot
