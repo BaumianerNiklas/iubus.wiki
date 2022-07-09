@@ -65,3 +65,17 @@ Here's a list of available iubus events, displayed in the following syntax:
 
 - `commandsDeploy`: emitted when iubus deploys commands to the Discord API. This only gets emitted for auto-redeploys, as Iubus needs access to your `IubusClient` to emit iubus events.
   - `ApplicationCommandData[]`: the commands that were sent to the Discord API
+
+## Example
+A simple listener that logs when Iubus re-deploys commands to the Discord API automatically
+```ts
+// inside a file like ./src/events/iubus/commandsDeploy.ts
+import { IubusEvent } from "iubus";
+
+export default new IubusEvent({
+	name: "commandsDeploy",
+	run(cmds, opts) {
+		console.log(`Deployed ${cmds.length} ${opts.deployGlobally ? "globally" : `to ${opts.guildId}`}!`);
+	},
+});
+```
