@@ -41,7 +41,7 @@ Iubus also provides so called `Iubus Events` that get emitted whenever something
 Here's a list of available iubus events, displayed in the following syntax: 
 
 - `eventKey`: description (minus a "emitted when")
-  - `param1`: description of first payload parameter
+  - `type of param1`: description of first payload parameter
   - ... further parameters that are passed
 ---
 - `commandRun`: a command run methods gets executed
